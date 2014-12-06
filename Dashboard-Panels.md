@@ -1,4 +1,4 @@
-Dashboard panels are the interface used to control the view(s) of your bundle. Panels are defined in your bundle's `[dashboard/panels.json](https://github.com/nodecg/nodecg/wiki/panels.json)` file.
+Dashboard panels are the interface used to control the view(s) of your bundle. Panels are defined in your bundle's [`dashboard/panels.json`](https://github.com/nodecg/nodecg/wiki/panels.json) file.
 
 ## Markup
 Panel markup can be written in either Jade or pure HTML. If a panel is written in Jade, it will have access to both the [bundle config](https://github.com/nodecg/nodecg/wiki/Bundle-configs) and the [NodeCG config](https://github.com/nodecg/nodecg/wiki/config.json) as locals `bundleConfig` and `ncgConfig`, respectively.
