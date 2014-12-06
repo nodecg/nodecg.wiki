@@ -1,4 +1,4 @@
-# [Home](https://github.com/nodecg/nodecg/wiki)
+### [Home](https://github.com/nodecg/nodecg/wiki)
 
 ## Using NodeCG
 * [config.json](https://github.com/nodecg/nodecg/wiki/config.json)
