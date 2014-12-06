@@ -5,7 +5,3 @@
 - Your bundle may run code on the server via an [extension](docs/extensions.md)
 - All bundle code (both client and server) has access to the [NodeCG API](docs/nodecg-api.md)
 - A bundle may have multiple panels and multiple views, though most will only have one of each
-
-[Extensions]()
-[Dashboard Panels]()
-[Views]()
