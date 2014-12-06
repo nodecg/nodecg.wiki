@@ -1,4 +1,3 @@
-#Creating NodeCG Extensions
 An extension is any bundle code that runs on the server (the NodeJS environment) and not on the client (the browser).
 Extensions let you extend the core of NodeCG, adding nearly any additional functionality that your bundle may need.
 Extensions are _always_ singletons. They are `require`d once by the core of NodeCG, then cached.
