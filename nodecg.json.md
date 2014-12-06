@@ -11,8 +11,6 @@
 
 - `authors` Array of strings. The authors of this package.
 
-- `resolutions` Array of strings. Most packages will only run at a single resolution. Currently used only for informational displays to the end user. Values should be stated as "720p", "1080p", "1440p", etc.
-
 - `license` String. The license used by your package (i.e., MIT, GPLv3).
 
 - `extension` (optional) Object. Describes the [NodeCG extension](extensions.md) entry point, if any.
@@ -36,9 +34,6 @@
     "Matt McNamara <matt@mattmcn.com>",
     "Anthony Oetzmann <aironaudio@googlemail.com>",
     "Atmo <brian@doublejump.eu>"
-  ],
-  "resolutions": [
-    "720p"
   ],
   "license": "MIT",
   "extension": {
