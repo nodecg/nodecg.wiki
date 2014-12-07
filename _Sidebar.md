@@ -8,5 +8,5 @@
 * [nodecg.json](https://github.com/nodecg/nodecg/wiki/nodecg.json)
 * [Using the API](https://github.com/nodecg/nodecg/wiki/Using-the-API)
 * [Dashboard Panels](https://github.com/nodecg/nodecg/wiki/Dashboard-Panels)
- * [panels.json]()
+ * [panels.json](https://github.com/nodecg/nodecg/wiki/panels.json)
 * [Extensions](https://github.com/nodecg/nodecg/wiki/Extensions)
