@@ -2,7 +2,7 @@
 * [Who's using NodeCG?](https://github.com/nodecg/nodecg/wiki/Who's-using-NodeCG%3F)
 
 ## Usage
-* [NodeCG config](https://github.com/nodecg/nodecg/wiki/config.json)
+* [NodeCG config](https://github.com/nodecg/nodecg/wiki/NodeCG-config)
 * [Bundle configs](https://github.com/nodecg/nodecg/wiki/Bundle-configs)
 
 ## [Making Bundles](https://github.com/nodecg/nodecg/wiki/Making-Bundles)
