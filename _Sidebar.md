@@ -1,6 +1,7 @@
-### [Home](https://github.com/nodecg/nodecg/wiki)
+## [Home](https://github.com/nodecg/nodecg/wiki)
+* [Who's using NodeCG?](https://github.com/nodecg/nodecg/wiki/Who's-using-NodeCG%3F)
 
-## Using NodeCG
+## Usage
 * [config.json](https://github.com/nodecg/nodecg/wiki/config.json)
 * [Bundle configs](https://github.com/nodecg/nodecg/wiki/Bundle-configs)
 
