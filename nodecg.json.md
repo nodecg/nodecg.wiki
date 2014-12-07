@@ -1,4 +1,4 @@
-`nodecg.json` a JSON manifest file. It is **required**, and tells NodeCG about your bundle.
+`nodecg.json` is a file that exists in each and every bundle. It is **required**, and tells NodeCG about your bundle.
 
 ##Schema
 - `name` String. The name of your package, must be unique. No two packages with identical names may be installed at the same time.
