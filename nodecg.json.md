@@ -28,7 +28,7 @@
   "license": "MIT",
   "extension": {
     "express": false,
-    "path": "index.js"
+    "path": "extension.js"
   },
   "bundleDependencies": [
     "some-bundle",
