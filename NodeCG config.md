@@ -1,3 +1,5 @@
+`cfg/nodecg.json` is an optional file that you can create to configure NodeCG.
+
 ##Schema
 - `host` String. The hostname of the machine running this instance of NodeCG.
 - `port` Integer. The port number you'd like this instance to listen to.
