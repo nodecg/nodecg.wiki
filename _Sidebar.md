@@ -10,3 +10,6 @@
 * [Dashboard Panels](https://github.com/nodecg/nodecg/wiki/Dashboard-Panels)
  * [panels.json](https://github.com/nodecg/nodecg/wiki/panels.json)
 * [Extensions](https://github.com/nodecg/nodecg/wiki/Extensions)
+
+## Tips
+* [Performance](https://github.com/nodecg/nodecg/wiki/Performance)
