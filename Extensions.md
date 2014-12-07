@@ -5,7 +5,7 @@ To access the NodeCG API, your extension _must_ export a function that accepts a
 
 ##Extension template
 ```javascript
-// nodecg/bundles/my-bundle/index.js
+// nodecg/bundles/my-bundle/extension.js
 // 'nodecg' is injected by the core of NodeCG
 module.exports = function(nodecg) {
     // Declare a synced var
