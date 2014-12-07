@@ -25,17 +25,10 @@ To run NodeCG in production, [pm2](https://github.com/Unitech/pm2) is recommende
 ### Usage
 - Open `http://localhost:9090/dashboard` to see the admin dashboard
 - For each bundle you install, you can see its graphic at `http://localhost:9090/view/{bundle-name}/`
-- You can configure NodeCG by creating a [config.json](docs/config.json.md) file.
+- You can configure NodeCG by creating a [config.json](https://github.com/nodecg/nodecg/wiki/config.json) file.
 
-### Installing bundles
-Each bundle _should_ be its own git repository. To install a bundle, it simply needs to be placed in the `bundles` folder. For example:
-```
-cd bundles
-git clone BUNDLE_REPO_URL
-```
-
-### Making bundles
-Full documentation on bundles can be found [here]().
+### Full Documentation
+Full docs can be found in the [wiki](https://github.com/nodecg/nodecg/wiki).
 
 ### Contributing
 1. Fork it ( http://github.com/nodecg/nodecg/fork )
