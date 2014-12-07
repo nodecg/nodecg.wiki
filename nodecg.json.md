@@ -1,3 +1,5 @@
+`nodecg.json` is the manifest file for your bundle. It is **required**, and tells NodeCG about your bundle.
+
 ##Schema
 - `name` String. The name of your package, must be unique. No two packages with identical names may be installed at the same time.
 - `version` [Semver](http://www.jakobm.com/semver-in-nodejs-and-npm) string. The version of your package.
