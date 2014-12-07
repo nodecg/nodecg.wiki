@@ -25,10 +25,10 @@ function myCallback(data, callback) {
 
 ##FAQ
 ###How do I load my bundle's extension?
-Your bundle's [nodecg.json](nodecg.json.md) must have the `extension` property.
+Your bundle's [nodecg.json](https://github.com/nodecg/nodecg/wiki/nodecg.json) must have the `extension` property.
 
 ###How can I access another bundle's extension?
-First, you _must_ declare that bundle as a `bundleDependency` in your [nodecg.json](nodecg.json.md).
+First, you _must_ declare that bundle as a `bundleDependency` in your [nodecg.json](https://github.com/nodecg/nodecg/wiki/nodecg.json).
 Then, you may access that bundle's extension via `nodecg.extensions[bundle-name]`.
 
 ###How can I define a custom route for my bundle?
