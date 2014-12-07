@@ -16,7 +16,7 @@ Dashboard panels are defined in your bundle's `dashboard/panels.json` file. Unle
     "title": "My Panel",
     "width": 2,
     "file": "panel.jade",
-    "faIcon": "fa-meh-o"
+    "faIcon": "fa-meh-o",
     "viewUrl": "/view/my-bundle/custom.html"
   }
 ]
