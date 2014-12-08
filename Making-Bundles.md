@@ -13,3 +13,19 @@
 To render graphics, make a [view](https://github.com/nodecg/nodecg/wiki/Views).  
 To control your graphics, make a [dashboard panel](https://github.com/nodecg/nodecg/wiki/Dashboard-Panels).  
 To run code on the server and extend the core of NodeCG, make an [extension](https://github.com/nodecg/nodecg/wiki/Extensions).
+
+###Example bundle file structure
+```
+my-bundle
+|-- dashboard
+|    |-- panels.json
+|    |-- myPanel.jade
+|    |-- myPanel.js
+|    |-- myPanel.css  
+|-- view
+|    |-- index.html
+|    |-- style.css
+|    |-- script.js
+|-- extension.js
+|-- nodecg.json
+```
