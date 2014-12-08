@@ -26,13 +26,13 @@ Every panel has the bundle name and panel name properties applied as classes. Fo
 To target all panels in your bundle:
 ```css
 .my-bundle {
-  /* define bundle-wide properties here */
+  /* define bundle-wide dashboard properties here */
 }
 ```
 
 To target a specific panel in your bundle:
 ```css
 .my-bundle.my-panel {
-  /* define panel-specific properties here */
+  /* define panel-specific dashboard properties here */
 }
 ```
