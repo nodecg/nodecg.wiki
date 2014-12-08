@@ -14,7 +14,7 @@ The NodeCG Dashboard uses [jQuery](https://jquery.com/). Dashboard javascript do
 
 Dashboard javascript also has access to a `$bundle` helper. This is a jQuery selector that targets all of your bundle's panels, and can be used as shorthand to easily scope code to your bundle. To further scope code down to a specific panel, the following snippet can be used:
 ```javascript
-// PANEL_NAME is the "name" field in panels.json
+// Replace PANEL_NAME with the value of your panel's 'name' field from panels.json
 var panel = $bundle.filter('.PANEL_NAME');
 ```
 
