@@ -2,9 +2,9 @@
 - Each bundle has its own folder in `nodecg/bundles/`
 - Each bundle _should_ be its own git repository
 - Bundles are composed of views, extensions, and dashboard panels
- - Views are the actual graphics to be rendered
- - Dashboard panels are used to control the view
- - Extensions are server-side code used to extend the core of NodeCG
+ - [Views](https://github.com/nodecg/nodecg/wiki/Views) are the actual graphics to be rendered
+ - [Dashboard panels](https://github.com/nodecg/nodecg/wiki/Dashboard-Panels) are used to control the view
+ - [Extensions](https://github.com/nodecg/nodecg/wiki/Extensions) are server-side code used to extend the core of NodeCG
 - A [nodecg.json](https://github.com/nodecg/nodecg/wiki/nodecg.json) file is **required** in the root directory of your bundle
 - Your bundle may run code on the server via an [extension](https://github.com/nodecg/nodecg/wiki/Extensions)
 - All bundle code (extension, view, and dashboard) has access to the [NodeCG API](https://github.com/nodecg/nodecg/wiki/Using-the-API)
