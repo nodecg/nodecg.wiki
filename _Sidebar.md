@@ -10,7 +10,7 @@
 * [Using the API](https://github.com/nodecg/nodecg/wiki/Using-the-API)
 * [Dashboard Panels](https://github.com/nodecg/nodecg/wiki/Dashboard-Panels)
  * [panels.json](https://github.com/nodecg/nodecg/wiki/panels.json)
- * [Views](https://github.com/nodecg/nodecg/wiki/Views)
+* [Views](https://github.com/nodecg/nodecg/wiki/Views)
 * [Extensions](https://github.com/nodecg/nodecg/wiki/Extensions)
 
 ## Tips
