@@ -37,7 +37,7 @@ nodecg.listenFor(String messageName[, String bundleName], function messageHandle
 
 ###Sending a message
 Messages have a name, an optional object containing any additional information you require, and an optional callback.
-Callbacks are not automatically invoked. They must be explicitly called by some piece of extension code [(Example)](extensions.md#invoking-a-callback-supplied-by-nodecgsendmessage).
+Callbacks are not automatically invoked. They must be explicitly called by some piece of extension code [(Example)](https://github.com/nodecg/nodecg/wiki/Using-the-API#invoking-a-callback-supplied-by-nodecgsendmessage).
 ```javascript
 nodecg.sendMessage(String messageName[, Object customData, function callback]);
 ```
