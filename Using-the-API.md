@@ -63,7 +63,11 @@ To send a message within your bundle, the following calls are valid
 nodecg.sendMessage('startAnimation', {duration: 10});
 nodecg.sendMessage('hideAnimation');
 ```
-You *can not* send a message to another bundle directly, it must listen for your messages.
+
+To send a message to another bundle directly
+```javascript
+nodecg.sendMessageToBundle('startAnimation', 'other-bundle', {duration: 10});
+```
 
 To listen for a message in your own bundle
 ```javascript
