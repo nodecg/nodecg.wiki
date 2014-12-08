@@ -7,5 +7,5 @@
 - A bundle may have multiple panels and multiple views, though most will only have one of each
 
 To render graphics, make a [view](https://github.com/nodecg/nodecg/wiki/Views).  
-To control your bundle, make a [dashboard panel](https://github.com/nodecg/nodecg/wiki/Dashboard-Panels).  
+To control your graphics, make a [dashboard panel](https://github.com/nodecg/nodecg/wiki/Dashboard-Panels).  
 To run code on the server and extend the core of NodeCG, make an [extension](https://github.com/nodecg/nodecg/wiki/Extensions).
