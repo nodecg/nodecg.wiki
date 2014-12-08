@@ -22,3 +22,17 @@ var panel = $bundle.filter('.PANEL_NAME');
 NodeCG uses [Bootstrap 3](http://getbootstrap.com/css/). If the built-in classes aren't adequate for your panel, you may define custom styles via *.css files in your bundle's `dashboard` folder. Dashboard styles are regular CSS. Extra care must be taken to ensure that any styles you define do not interfere with other panels. 
 
 Every panel has the bundle name and panel name properties applied as classes. For example, a panel named `test-panel` in a bundle named `test-bundle` would have the classes `.test-bundle .test-panel`.
+
+To target all panels in your bundle:
+```css
+.my-bundle {
+  /* define bundle-wide properties here */
+}
+```
+
+To target a specific panel in your bundle:
+```css
+.my-bundle.my-panel {
+  /* define panel-specific properties here */
+}
+```
