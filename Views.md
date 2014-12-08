@@ -1,0 +1,12 @@
+While [extensions](https://github.com/nodecg/nodecg/wiki/Extensions) and [dashboard panels](https://github.com/nodecg/nodecg/wiki/Dashboard-Panels) are somewhat opinionated in their implementations, views are completely unrestricted. NodeCG imposes no policies, restrictions, or guidelines on how you should make your view. There are so many ways to accomplish animations in HTML that it would be impossible for us to account for them all.
+
+Any files that you place in your bundle's `view` folder will be accessible from `http://your.nodecg.url:PORT/view/your-bundle/`. For example, the file `view/picture.png` can be accessed from `http://your.nodecg.url:PORT/view/your-bundle/picture.png`.
+
+###Markup
+NodeCG offers no alternative rendering engines for markup by default. If you wish to write your view markup in something other than pure HTML, you can add a [custom route](https://github.com/nodecg/nodecg/wiki/Extensions#how-can-i-define-a-custom-route-for-my-bundle) to your bundle's extension.
+
+###Javascript
+To access the NodeCG API, you must wait for the `ncgReady` event to be fired. More information can be found in the [API documentation](https://github.com/nodecg/nodecg/wiki/Using-the-API#from-a-view).
+
+###CSS
+Nothing special here, just pure CSS.
