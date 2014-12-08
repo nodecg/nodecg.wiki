@@ -22,7 +22,7 @@ document.addEventListener("ncgReady", function() {
 This is to ensure the scripts NodeCG depends on are loaded and configured before the view attempts to use the API.
 
 ###From an extension
-If your extension meets the [follows the template](https://github.com/nodecg/nodecg/wiki/Extensions#extension-template), it will have access to a `nodecg` object, without the need for any extra code.
+If your extension [follows the template](https://github.com/nodecg/nodecg/wiki/Extensions#extension-template), it will have access to a `nodecg` object, without the need for any extra code.
 
 
 ##Messages
