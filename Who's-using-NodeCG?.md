@@ -4,7 +4,8 @@ NodeCG is used in production by several esports organizations and major Twitch b
 * [GiantWaffle](http://twitch.tv/giantwaffle)
 * [Dansgaming](http://twitch.tv/dansgaming)
 * [Crumps2](http://twitch.tv/crumps2)
-* [Wolv21](http://www.twitch.tv/wolv21)
+* [Wolv21](http://twitch.tv/wolv21)
+* [Bisnap](http://twitch.tv/bisnap)
 
 #####Esports Organizations
 * [TeamFortress.tv](http://teamfortress.tv)
