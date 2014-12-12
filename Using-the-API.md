@@ -95,13 +95,14 @@ If the variable has already been declared, this will not overwrite the existing 
 To access a var from a given NodeCG API instance, it _must_ first be declared by that instance, even if another instance has already declared it.
 
 NOTE: As of this writing, it is not possible for a NodeCG API instance to listen to two variables of the same name, even if they belong to two different bundles.
-This is because variables are accessed via `nodecg.variables[variable-name]`, with no respect to the bundle name. This may change in the future.
+This is because variables are accessed via `nodecg.variables[variable-name]`, with no respect to the bundle name. This may change in the future.  
+Additionally, for backwards compatibility `declareSyncedVar` also supports `variableName` in place of `name`, and `initialVal` in place of `initialValue`.
 
 ```javascript
 nodecg.declareSyncedVar({
-  variableName: 'myVar',
+  name: 'myVar',
   bundleName: 'my-bundle', //optional, defaults to the name of the current bundle. can be used to listen to another bundle's variable
-  initialVal: 123, //optional, specifies an initial val to set the variable to if it doesn't yet exist
+  initialValue: 123, //optional, specifies an initial val to set the variable to if it doesn't yet exist
   setter: function(newVal) {} // callback fired whenever the value of this variable changes
 })
 ```
