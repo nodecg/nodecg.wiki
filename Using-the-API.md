@@ -12,12 +12,12 @@ In views, you must include `<script src="/viewsetup.js"></script>` at the bottom
 $(document).on('ncgReady', function() {
   //I can use the nodecg object now!
   nodecg.listenFor...
-}
+});
 
 //alternatively, without using jQuery
 document.addEventListener("ncgReady", function() {
   ...
-}
+});
 ```
 This is to ensure the scripts NodeCG depends on are loaded and configured before the view attempts to use the API.
 
