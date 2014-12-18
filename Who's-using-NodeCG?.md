@@ -9,6 +9,7 @@ NodeCG is used in production by several esports organizations and major Twitch b
 
 #####Esports Organizations
 * [TeamFortress.tv](http://teamfortress.tv)
+* [eXtelevision](https://www.youtube.com/user/CommFT)
 
 #####Charity Organizations
 * [Awesome Games Done Quick 2015](https://gamesdonequick.com/)
