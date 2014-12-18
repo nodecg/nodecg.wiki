@@ -139,6 +139,6 @@ app.get('/secreturl', nodecg.util.authCheck, function(req, res) {
 ```
 
 ## OBS Remote
-NodeCG includes our [OBS Remote JS library](https://github.com/nodecg/obs-remote-js), which provides an API for communicating with Open Broadcaster Software vis the OBS Remote plugin.
+NodeCG includes our [OBS Remote JS library](https://github.com/nodecg/obs-remote-js), which provides an API for communicating with Open Broadcaster Software via the [OBS Remote plugin](http://www.obsremote.com/).
 
 Extensions can use it via `require('obs-remote')`, and views can use it by including `<script src="/components/obs-remote/dist/obs-remote.min.js"></script>`. Dashboard panels will already have access to the library.
