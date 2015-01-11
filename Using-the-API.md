@@ -48,7 +48,7 @@ nodecg.sendMessageToBundle(String messageName, String bundleName[, Object custom
 
 ###Invoking a callback supplied by nodecg.sendMessage
 Bundles may need to supply a callback to their [sendMessage](nodecg-api.md#sending-a-message) operations.
-For these callbacks to work, there must be code in place to invoke them.
+For these callbacks to work, there must be code in place to invoke them. Currently, callbacks only work for client-to-server messages. That is to say, **callbacks only work if you are sending a message from either the dashboard or a view page**. They will **not work if you are sending a message from an extension**. This is a limitation of Socket.IO, which handles NodeCG's messaging.
 ````javascript
 var myData = { name: 'Geoff' };
 
