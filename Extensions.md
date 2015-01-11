@@ -32,7 +32,7 @@ First, you _must_ declare that bundle as a `bundleDependency` in your [nodecg.js
 Then, you may access that bundle's extension via `nodecg.extensions[bundle-name]`.
 
 ###How can I define a custom route for my bundle?
-If an extension exports an express app, it will automatically be mounted.
+Set the `extension.express` property of your bundle's [nodecg.json](https://github.com/nodecg/nodecg/wiki/nodecg.json) to `true`, and export an [express](http://expressjs.com/) app.
 Below is an example of an extension exporting an express app:
 
 ```javascript
