@@ -11,4 +11,4 @@ NodeCG offers no alternative rendering engines for markup by default. If you wis
 To access the NodeCG API, you must include `/viewsetup.js` in your markup and wait for the `ncgReady` event to be fired. More information can be found in the [API documentation](https://github.com/nodecg/nodecg/wiki/Using-the-API#from-a-view).
 
 ###CSS
-Nothing special here, just pure CSS.
+Similar to markup, CSS is served raw with no special rendering engines. You can add a [custom route](https://github.com/nodecg/nodecg/wiki/Extensions#how-can-i-define-a-custom-route-for-my-bundle) to your bundle's extension if you wish to serve something other than pure CSS, but static compilation is preferred.
