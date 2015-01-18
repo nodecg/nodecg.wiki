@@ -23,6 +23,16 @@ function myCallback(data, callback) {
 }
 ```
 
+##Logging
+Extensions have access to the `nodecg.log` function, which allows for easy file and console logging.
+```
+nodecg.log.trace('this is the highest level of logging');
+nodecg.log.debug('a bit less spammy than trace');
+nodecg.log.info('the default level, stuff that operators will always want to know, but that isn't an error');
+nodecg.log.warn('warning!');
+nodecg.log.error('error!');
+```
+
 ##FAQ
 ###How do I load my bundle's extension?
 Your bundle's [nodecg.json](https://github.com/nodecg/nodecg/wiki/nodecg.json) must have the `extension` property.
