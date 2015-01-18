@@ -11,7 +11,9 @@
 - `extension` (optional) Object. Describes the [NodeCG extension](https://github.com/nodecg/nodecg/wiki/Extensions) entry point, if any.
     - `express` Boolean. Whether or not the extension exports an express app.
     - `path` String. The file path to the main extension file. This will be mounted by `require`.
-- `bundleDependencies` (optional) Array. Names of the bundles your bundle depends on, if any.
+- `bundleDependencies` (optional) Array. Names of other NodeCG bundles that your bundle depends on, if any.
+- `dependencies` (optional) Object. The same as npm's package.json dependencies. Names and versions of npm packages that your bundle depends on. These will be fetched at startup.
+- `devDependencies` (optional) Object. The same as npm's package.json devDependencies. Names and versions of npm packages that development of your bundle depends on. Installed via [nodecg-cli](https://www.npmjs.com/package/nodecg-cli) (`nodecg install --dev` from the bundle folder)
 
 ##Example
 ```json
@@ -35,6 +37,15 @@
   "bundleDependencies": [
     "some-bundle",
     "another-bundle"
-  ]
+  ],
+  "dependencies": {
+    "request": "^2.51.0",
+    "google-spreadsheet": "~0.2.8"
+  },
+  "devDependencies": {
+    "grunt": "~0.4.5",
+    "grunt-contrib-jade": "~0.14.0",
+    "grunt-contrib-watch": "~0.6.1"
+  }
 }
 ```
