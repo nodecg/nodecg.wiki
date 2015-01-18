@@ -47,19 +47,3 @@ module.exports = function(nodecg) {
     return app;
 };
 ````
-
-###What if my bundle's extension relies on a npm package that NodeCG doesn't have?
-You can use [squirrel](https://github.com/DamonOehlman/squirrel) to lazy-install and lazy-load any npm package that your bundle(s) need:
-```javascript
-var express = require('express'),
-    app = module.exports = express(),
-    squirrel = require('squirrel');
-
-module.exports = function(nodecg) {
-    squirrel('jsdom', function(err, jsdom) {
-        app.get('/mybundle/customroute', function(req, res) {
-            //do something that requires jsdom
-        });
-    });
-}
-```
