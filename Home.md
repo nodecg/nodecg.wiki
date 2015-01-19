@@ -1,4 +1,4 @@
-#NodeCG.
+#NodeCG
 
 You're looking splendid today.
 
