@@ -13,5 +13,5 @@ Alpha is expensive to render. Try to keep your images and videos with alpha crop
 **Avoid multiple CSS masks**  
 [CSS masks](http://www.html5rocks.com/en/tutorials/masking/adobe/) have their uses, but layering multiple masks in a scene can lead to significant performance reductions. When possible, use a culling `div` with `overflow: hidden` instead.
 
-**Compress your images**
+**Compress your images**  
 Compressed images won't help framerate, but they will improve load times. Compressing your PNGs with a service such as [TinyPNG](https://tinypng.com/) can result in dramatically reduced filesizes. Be careful when compressing images with subtle gradients, as some detail may be lost.
