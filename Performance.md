@@ -4,6 +4,9 @@ For animations that are always the same, pre-rendering them as webm video (which
 **Use sprite sheets when appropriate**  
 For short pre-rendered animations, a sprite sheet might be the best solution. If done right, they can be smaller in size and perform better than their `<video>` counterpart. There are many frameworks and tools out there for sprite sheet creation, but [EaselJS](http://www.createjs.com/#!/EaselJS) (javascript framework) and [TexturePacker](https://www.codeandweb.com/texturepacker) (sprite sheet creation program) are a good place to start.
 
+**A <div> is faster than a picture or video**
+Videos and sprite sheets can be nice shortcuts, but if your graphic is struggling to maintain a solid framerate then you may need to consider breaking it down into smaller parts. A handful of `<div>`s will generally perform better than a video or sprite sheet, unless you are applying many expensive CSS styles to them.
+
 **Minimize alpha pixels**  
 Alpha is expensive to render. Try to keep your images and videos with alpha cropped as much as possible.
 
