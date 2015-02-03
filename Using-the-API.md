@@ -115,6 +115,11 @@ A synced variable may only be accessed after it has been declared by the given i
 var value = nodecg.variables.myVar; // value = 123
 ```
 
+If you only need to access a synced variable once and do not wish to subscribe to it, `readSyncedVar()` will let you do so:
+```javascript
+nodecg.readSyncedVar(String variableName[, String bundleName], function callback(val));
+```
+
 ###Caveats
 Currently, syncedVars do not handle objects or arrays well.
 
