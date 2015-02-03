@@ -24,6 +24,10 @@
         - `enabled` Boolean. Whether or not file logging is enabled.
         - `path` String. File path and name to use for log file.
         - `level` String. Lowest importance of messages which should be logged. Must be `"trace"`, `"debug"`, `"info"`, `"warn"` or `"error"`
+- `ssl` Object. Contains HTTPS/SSL configuration properties.
+    - `enabled` Boolean. Whether or not to enable SSL.
+    - `keyPath` String. Path to SSL key.
+    - `certificatePath` String. Path to SSL certificate.
 
 ##Example
 ```json
@@ -61,6 +65,11 @@
             "path": "logs/server.log",
             "level": "info"
         }
+    }
+    "ssl": {
+        "enabled": false,
+        "keyPath": "",
+        "certificatePath": ""
     }
 }
 ```
