@@ -65,7 +65,7 @@
             "path": "logs/server.log",
             "level": "info"
         }
-    }
+    },
     "ssl": {
         "enabled": false,
         "keyPath": "",
