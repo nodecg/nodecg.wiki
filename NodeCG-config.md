@@ -68,8 +68,8 @@
     },
     "ssl": {
         "enabled": false,
-        "keyPath": "../ssl/my_domain.key",
-        "certificatePath": "../ssl/my_domain.crt"
+        "keyPath": "/etc/ssl/private/my_domain.key",
+        "certificatePath": "/etc/ssl/certs/my_domain.crt"
     }
 }
 ```
