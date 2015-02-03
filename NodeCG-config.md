@@ -68,8 +68,8 @@
     },
     "ssl": {
         "enabled": false,
-        "keyPath": "",
-        "certificatePath": ""
+        "keyPath": "../ssl/my_domain.key",
+        "certificatePath": "../ssl/my_domain.crt"
     }
 }
 ```
